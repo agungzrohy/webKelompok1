@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Header/Hero Section */
+.hero {
+  background-color: #007bff;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hero h1 {
+  margin-bottom: 5px;
+  font-size: 2.5em;
+}
+
+.hero p {
+  font-size: 1.2em;
+}
+
+/* Container untuk konten utama */
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Bagian Anggota Tim */
+.team-members h2 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 30px;
+}
+
+.member-list {
+  display: flex; /* Mengatur tata letak anggota secara horizontal */
+  flex-wrap: wrap; /* Memungkinkan anggota pindah baris jika layar kecil */
+  gap: 20px; /* Jarak antar kartu anggota */
+  justify-content: center; /* Memposisikan kartu di tengah */
+}
+
+.member-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 200px; /* Lebar tetap untuk setiap kartu */
+  transition: transform 0.3s ease; /* Efek hover */
+}
+
+.member-card:hover {
+  transform: translateY(-5px); /* Sedikit naik saat di-hover */
+}
+
+.member-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%; /* Membuat foto menjadi lingkaran */
+  object-fit: cover; /* Memastikan gambar terpotong rapi */
+  margin-bottom: 15px;
+  border: 3px solid #007bff; /* Garis tepi pada foto */
+}
+
+.member-card h3 {
+  margin: 10px 0 5px 0;
+  color: #333;
+}
+
+.member-card p {
+  color: #666;
+  font-style: italic;
+}
+
+/* Footer */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
